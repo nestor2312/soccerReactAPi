@@ -10,7 +10,7 @@ const PruebaElim = ({ rondas, Images, ErrorLogo, abreviarNombre }) => {
    const nombresFases = {
     dieciseisavos: "Dieciseisavos",
     octavos: "Octavos",
-    cuartos: "Cuartos",
+    cuartos: "Cuartosss",
     semis: "Semis",
     final: "Final"
   };
