@@ -739,7 +739,7 @@ style={vista === 'llaves'
       {[
         { id: 'dieciseisavos', titulo: 'Dieciseisavos de Final' },
         { id: 'octavos', titulo: 'Octavos de Final' },
-        { id: 'cuartos', titulo: 'Cuartos de Final' },
+        { id: 'cuartos', titulo: 'Muerte Subita Directa' },
         { id: 'semis', titulo: 'Semifinales' },
         { id: 'tercer_puesto', titulo: 'Tercer puesto' },
         { id: 'final', titulo: 'Gran Final' }
@@ -965,7 +965,7 @@ style={vista === 'llaves'
       {[
         { id: 'dieciseisavos', titulo: 'Dieciseisavos de Final' },
         { id: 'octavos', titulo: 'Octavos de Final' },
-        { id: 'cuartos', titulo: 'Cuartos de Final' },
+        { id: 'cuartos', titulo: 'Muerte Subita Directa' },
         { id: 'semis', titulo: 'Semifinales' },
         { id: 'tercer_puesto', titulo: 'Tercer puesto' },
         { id: 'final', titulo: 'Gran Final' }
