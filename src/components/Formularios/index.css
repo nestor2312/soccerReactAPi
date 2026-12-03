@@ -798,6 +798,15 @@ input{
     .TITULO{
       font-size: 20px;
     }
+
+    .titulos {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       
+        gap: 6px;
+    }
+
     .conectores .conector .conector_doble {
       width: 15;
       padding: 0px;

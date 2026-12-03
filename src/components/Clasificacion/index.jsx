@@ -153,10 +153,21 @@ const Clasificacion = () => {
                     </div>
                   </div>
                 ))
-              ) : (
+              ) 
+              : (
                 <p>No hay datos disponibles.</p>
               )}
-            </div>
+<div className="mt-3 d-flex align-items-start gap-2">
+  {/* Cuadrito de color */}
+  <span 
+    className="d-inline-block fila-resaltada rounded-1 flex-shrink-0" 
+    style={{ width: '16px', height: '16px' }}
+  ></span>
+  
+  <h5 className="mb-0 team">
+    Los equipos de color clasifican directo. <br/> Los equipos ubicados en la <strong>posicion 3</strong>  de los <strong>grupos A y B</strong> jugaran repechaje
+  </h5>
+</div>            </div>
             {datosGrupos && datosGrupos.length > 0 && (
               <div className="pagination mt-4 mb-3">
                 <button
