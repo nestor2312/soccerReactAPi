@@ -725,10 +725,10 @@ style={vista === 'llaves'
 
   <h5 className="mb-0 team">
     Los enfrentamientos de <strong>muerte súbita</strong> <br />
-    <strong>Llave 1:</strong> A1 <strong className="titulo2">VS</strong> C2  <br />
-    <strong>Llave 2:</strong> C1 <strong className="titulo2">VS</strong> B3  <br />
-    <strong>Llave 3:</strong> B1 <strong className="titulo2">VS</strong> A3  <br />
-    <strong>Llave 4:</strong> A2 <strong className="titulo2">VS</strong> B2
+    <strong>Llave 1:</strong> C1 <strong className="titulo2">VS</strong> REPECHAJE   <br />
+    <strong>Llave 2:</strong> A2 <strong className="titulo2">VS</strong> B2  <br />
+    <strong>Llave 3:</strong> A1 <strong className="titulo2">VS</strong> C3  <br />
+    <strong>Llave 4:</strong> B1 <strong className="titulo2">VS</strong> C2
   </h5>
 </div>
 
