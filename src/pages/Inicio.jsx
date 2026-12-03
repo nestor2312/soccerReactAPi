@@ -714,9 +714,27 @@ style={vista === 'llaves'
           />
 
         </div>
+        
       ))}
 
+
+
+<div className="mt-3 d-flex align-items-start gap-2">
+  {/* Cuadrito de color */}
+ 
+
+  <h5 className="mb-0 team">
+    Los enfrentamientos de <strong>muerte súbita</strong> <br />
+    <strong>Llave 1:</strong> A1 <strong className="titulo2">VS</strong> C2  <br />
+    <strong>Llave 2:</strong> C1 <strong className="titulo2">VS</strong> B3  <br />
+    <strong>Llave 3:</strong> B1 <strong className="titulo2">VS</strong> A3  <br />
+    <strong>Llave 4:</strong> A2 <strong className="titulo2">VS</strong> B2
+  </h5>
+</div>
+
+
     </div>
+
 
   ) : vista === 'lista' ? (
 
