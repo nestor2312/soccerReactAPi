@@ -719,17 +719,52 @@ style={vista === 'llaves'
 
 
 
-<div className="mt-3 d-flex align-items-start gap-2">
-  {/* Cuadrito de color */}
- 
+<div className="mt-3 p-3 rounded-3 border ">
+  <div className="d-flex align-items-center gap-2 mb-2">
+    
+    <span className="fw-semibold team">
+      Enfrentamientos de <strong className="text-danger">Muerte Súbita</strong>
+    </span>
+  </div>
 
-  <h5 className="mb-0 team">
-    Los enfrentamientos de <strong>muerte súbita</strong> <br />
-    <strong>Llave 1:</strong> C1 <strong className="titulo2">VS</strong> REPECHAJE   <br />
-    <strong>Llave 2:</strong> A2 <strong className="titulo2">VS</strong> B2  <br />
-    <strong>Llave 3:</strong> A1 <strong className="titulo2">VS</strong> C3  <br />
-    <strong>Llave 4:</strong> B1 <strong className="titulo2">VS</strong> C2
-  </h5>
+  <div className="row g-2 team">
+    <div className="col-12 col-sm-6">
+      <div className="d-flex align-items-center justify-content-between px-3 py-2  border rounded-2">
+        <span className="fw-bold small text-secondary">Llave 1</span>
+        <span>
+          <strong>A1</strong> <strong className="titulo2 mx-1">VS</strong> <strong>C3</strong>
+        </span>
+      </div>
+    </div>
+
+    <div className="col-12 col-sm-6">
+      <div className="d-flex align-items-center justify-content-between px-3 py-2  border rounded-2">
+        <span className="fw-bold small text-secondary">Llave 2</span>
+        <span>
+          <strong>B1</strong> <strong className="titulo2 mx-1">VS</strong> <strong>A2</strong>
+        </span>
+      </div>
+    </div>
+
+    <div className="col-12 col-sm-6">
+      <div className="d-flex align-items-center justify-content-between px-3 py-2  border rounded-2">
+        <span className="fw-bold small text-secondary">Llave 3</span>
+        <span>
+          <strong>C1</strong> <strong className="titulo2 mx-1">VS</strong> <strong>B2</strong>
+        </span>
+      </div>
+    </div>
+
+    <div className="col-12 col-sm-6">
+      <div className="d-flex align-items-center justify-content-between px-3 py-2  border rounded-2">
+        <span className="fw-bold small text-secondary">Llave 4</span>
+        <span>
+          <strong>C2</strong> <strong className="titulo2 mx-1">VS</strong>{" "}
+          <span className="badge text-bg-warning text-dark">REPECHAJE</span>
+        </span>
+      </div>
+    </div>
+  </div>
 </div>
 
 
