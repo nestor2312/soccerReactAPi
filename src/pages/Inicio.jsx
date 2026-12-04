@@ -802,7 +802,7 @@ style={vista === 'llaves'
         {[
           { id: 'dieciseisavos', titulo: 'Muerte Subita' },
           { id: 'octavos', titulo: 'Octavos de Final' },
-          { id: 'cuartos', titulo: 'Cuartos de Final' },
+          { id: 'cuartos', titulo: 'Muerte subita' },
           { id: 'semis', titulo: 'Semifinales' },
           { id: 'tercer_puesto', titulo: 'Tercer puesto' },
           { id: 'final', titulo: 'Gran Final' }
@@ -1107,61 +1107,81 @@ style={vista === 'llaves'
                 const totalB = (p.marcador2_ida ?? 0) + (p.marcador2_vuelta ?? 0);
 
                 return (
-                  <div key={p.id} className="col-12" onClick={() => handleOpenModal(p)}>
-                    <div className="p-3 shadow-sm"
-                      style={{
-                        background: "var(--cards-playoffs)",
-                        borderRadius: '12px',
-                        cursor: 'pointer'
-                      }}>
+                 <div key={p.id} className="col-12" onClick={() => handleOpenModal(p)}>
+  <div
+    className="p-2 p-sm-3 shadow-sm"
+    style={{
+      background: "var(--cards-playoffs)",
+      borderRadius: "12px",
+      cursor: "pointer",
+      overflow: "hidden",
+    }}
+  >
+    <div className="d-flex align-items-center gap-1 gap-sm-2">
+      {/* EQUIPO A */}
+      <div
+        className="d-flex align-items-center gap-2"
+        style={{ flex: "1 1 0%", minWidth: 0 }}
+      >
+        <img
+          src={`${Images}/${p.equipo_aa?.archivo}`}
+          alt={p.equipo_aa?.nombre || "Equipo A"}
+          className="flex-shrink-0 rounded-circle object-fit-cover"
+          style={{ width: "36px", height: "36px" }}
+          onError={(e) => {
+            e.currentTarget.onerror = null;
+            e.currentTarget.src = ErrorLogo;
+          }}
+        />
+        <span className="text-white text-uppercase fw-bold small text-truncate">
+          {p.equipo_aa?.nombre || "Por definir"}
+        </span>
+      </div>
 
-                      <div className="d-flex align-items-center">
-                        {/* EQUIPO A */}
-                        <div className="d-flex align-items-center gap-2" style={{ flex: 1 }}>
-                          <img
-                            src={`${Images}/${p.equipo_aa?.archivo}`}
-                            width="40"
-                            height="40"
-                            onError={(e) => e.target.src = ErrorLogo}
-                          />
-                          <span className="text-white text-uppercase fw-bold small text-truncate">
-                            {p.equipo_aa?.nombre || 'Por definir'}
-                          </span>
-                        </div>
+      {/* CENTRO */}
+      <div
+        className="text-center flex-shrink-0 px-1"
+        style={{ minWidth: "64px", maxWidth: "84px" }}
+      >
+        <div className="text-white small lh-1 mb-1">
+          {p.hora ? p.hora.slice(0, 5) : "--:--"}
+        </div>
+        {p.marcador1_ida == null ? (
+          <span className="badge rounded-pill px-2 py-1 glass">VS</span>
+        ) : (
+          <strong className="text-white small">
+            {totalA} - {totalB}
+          </strong>
+        )}
+      </div>
 
-                        {/* CENTRO */}
-                        <div className="text-center mx-2" style={{ width: '80px' }}>
-                          <div className="text-white small">
-                            {p.hora ? p.hora.slice(0,5) : '--:--'}
-                          </div>
-                          {p.marcador1_ida == null ? (
-                            <span className="badge rounded-pill px-3 py-2 glass">VS</span>
-                          ) : (
-                            <strong className="text-white">{totalA} - {totalB}</strong>
-                          )}
-                        </div>
+      {/* EQUIPO B */}
+      <div
+        className="d-flex align-items-center justify-content-end gap-2 text-end"
+        style={{ flex: "1 1 0%", minWidth: 0 }}
+      >
+        <span className="text-white text-uppercase fw-bold small text-truncate">
+          {p.equipo_b?.nombre || "Por definir"}
+        </span>
+        <img
+          src={`${Images}/${p.equipo_b?.archivo}`}
+          alt={p.equipo_b?.nombre || "Equipo B"}
+          className="flex-shrink-0 rounded-circle object-fit-cover"
+          style={{ width: "36px", height: "36px" }}
+          onError={(e) => {
+            e.currentTarget.onerror = null;
+            e.currentTarget.src = ErrorLogo;
+          }}
+        />
+      </div>
+    </div>
 
-                        {/* EQUIPO B */}
-                        <div className="d-flex align-items-center justify-content-end gap-2 text-end" style={{ flex: 1 }}>
-                          <span className="text-white text-uppercase fw-bold small text-truncate">
-                            {p.equipo_b?.nombre || 'Por definir'}
-                          </span>
-                          <img
-                            src={`${Images}/${p.equipo_b?.archivo}`}
-                            width="40"
-                            height="40"
-                            onError={(e) => e.target.src = ErrorLogo}
-                          />
-                        </div>
-                      </div>
-
-                      {/* SEDE */}
-                      <div className="text-center mt-2 small text-white opacity-75">
-                        {p.sede || "Sede por definir"}
-                      </div>
-
-                    </div>
-                  </div>
+    {/* SEDE */}
+    <div className="text-center mt-2 small text-white opacity-75 text-truncate">
+      {p.sede || "Sede por definir"}
+    </div>
+  </div>
+</div>
                 );
               })}
             </div>
