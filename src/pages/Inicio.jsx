@@ -741,7 +741,7 @@ style={vista === 'llaves'
       <div className="d-flex align-items-center justify-content-between px-3 py-2  border rounded-2">
         <span className="fw-bold small text-secondary">Llave 2</span>
         <span>
-          <strong>B1</strong> <strong className="titulo2 mx-1">VS</strong> <strong>A2</strong>
+          <strong>C1</strong> <strong className="titulo2 mx-1">VS</strong> <strong>B2</strong>
         </span>
       </div>
     </div>
@@ -750,7 +750,7 @@ style={vista === 'llaves'
       <div className="d-flex align-items-center justify-content-between px-3 py-2  border rounded-2">
         <span className="fw-bold small text-secondary">Llave 3</span>
         <span>
-          <strong>C1</strong> <strong className="titulo2 mx-1">VS</strong> <strong>B2</strong>
+          <strong>B1</strong> <strong className="titulo2 mx-1">VS</strong> <strong>A2</strong>
         </span>
       </div>
     </div>
