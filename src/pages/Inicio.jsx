@@ -768,7 +768,7 @@ style={vista === 'llaves'
 </div>
 <div className="d-flex align-items-center gap-2 mb-2">
     
-    <span className="fw-semibold team">
+    <span className="fw-semibold team mx-3 mt-2">
      En caso de que el <strong>3C</strong> quede en{" "}
     <strong>igualdad de puntos</strong> con otro equipo, se jugará un{" "}
     <strong className="titulo2">REPECHAJE</strong> para definir quién ocupa ese
@@ -1080,18 +1080,35 @@ style={vista === 'llaves'
 
       {/* 🔥 RONDAS Y PARTIDOS DEL DÍA */}
       {[
-        { id: 'dieciseisavos', titulo: 'Dieciseisavos de Final' },
-        { id: 'octavos', titulo: 'Octavos de Final' },
-        { id: 'cuartos', titulo: 'Muerte Subita' },
-        { id: 'semis', titulo: 'Semifinales' },
-        { id: 'tercer_puesto', titulo: 'Tercer puesto' },
-        { id: 'final', titulo: 'Gran Final' }
-      ].map((ronda) => {
-        
-        const partidos = partidosDelDia[ronda.id] || [];
-        if (partidos.length === 0) return null;
+  { id: 'dieciseisavos', titulo: 'Dieciseisavos de Final' },
+  { id: 'octavos', titulo: 'Octavos de Final' },
+  { id: 'cuartos', titulo: 'Muerte Subita' },
+  { id: 'semis', titulo: 'Semifinales' },
+  { id: 'tercer_puesto', titulo: 'Tercer puesto' },
+  { id: 'final', titulo: 'Gran Final' }
+]
+  .map((ronda) => {
+    const partidos = ordenarPorHora([
+      ...(partidosDelDia[ronda.id] || [])
+    ]);
 
-        const partidosOrdenados = ordenarPorHora(partidos);
+    const primeraHora =
+      partidos.find(p => p.hora)?.hora || '99:99';
+
+    return {
+      ...ronda,
+      partidos,
+      primeraHora
+    };
+  })
+  .filter(ronda => ronda.partidos.length > 0)
+  .sort((a, b) =>
+    a.primeraHora.localeCompare(b.primeraHora)
+  )
+  .map((ronda) => {
+
+    const partidos = ronda.partidos;
+    const partidosOrdenados = partidos;
 
         return (
           <div key={ronda.id} className="mb-3">
