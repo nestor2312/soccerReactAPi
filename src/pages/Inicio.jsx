@@ -766,6 +766,15 @@ style={vista === 'llaves'
     </div>
   </div>
 </div>
+<div className="d-flex align-items-center gap-2 mb-2">
+    
+    <span className="fw-semibold team">
+     En caso de que el <strong>3C</strong> quede en{" "}
+    <strong>igualdad de puntos</strong> con otro equipo, se jugará un{" "}
+    <strong className="titulo2">REPECHAJE</strong> para definir quién ocupa ese
+    puesto.
+    </span>
+  </div>
 
 
     </div>

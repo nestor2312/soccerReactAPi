@@ -657,7 +657,7 @@ const openEventsModal = (partido, instancia = "normal") => {
                 {/* Cambia value="" por value="General" */}
                 <option value="General">General / Única</option>
                 <option value="Repechaje">Copa Oro</option>
-                <option value="Copa Plata">Copa Plata</option>
+                <option value="Repechaje 2 ">Copa Plata</option>
                 <option value="Copa Bronce">Copa Bronce</option>
               </select>
               <small className="text-muted">
